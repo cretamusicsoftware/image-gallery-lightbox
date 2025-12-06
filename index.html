@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html lang="en" dir="ltr">
+  <head>
+    <!-- Defines character encoding -->
+    <meta charset="utf-8" />
+
+    <!-- Page title shown in the browser tab -->
+    <title>Image Gallery with Lightbox</title>
+
+    <!-- Main stylesheet for layout and styling -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Makes the page responsive on all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Unicons icon library for icons used in the UI -->
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+
+    <!-- JavaScript file for gallery and lightbox functionality -->
+    <script src="scripts.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Page heading -->
+    <h1>Image Gallery with Lightbox</h1>
+
+    <!-- Lightbox overlay (hidden by default) -->
+    <div class="lightbox">
+      <div class="wrapper">
+        <header>
+          <!-- Lightbox title and icon -->
+          <div class="details">
+            <i class="uil uil-camera"></i>
+            <span>Image Preview</span>
+          </div>
+
+          <!-- Close button for lightbox -->
+          <div class="buttons">
+            <i class="close-icon uil uil-times"></i>
+          </div>
+        </header>
+
+        <!-- Image preview container -->
+        <div class="preview-img">
+          <div class="img">
+            <img src="" alt="preview-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gallery section -->
+    <section class="gallery">
+      <!-- List of image thumbnails -->
+      <ul class="images">
+        <li class="img"><img src="images/img-1.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-2.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-3.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-4.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-5.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-6.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-7.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-8.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-9.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-10.jpg" alt="img" /></li>
+        <li class="img"><img src="images/img-11.jpg" alt="img" /></li>
+      </ul>
+    </section>
+  </body>
+</html>
